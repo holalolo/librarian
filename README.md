@@ -4,7 +4,7 @@ A question-answering service over the **FastAPI documentation** — 1,389 indexe
 
 Built for CS496 AI Engineering, Project 2.
 
-**Live service:** _(paste your Streamlit URL here once deployed)_
+**Live service:** https://librarian-9vauzyc33htenm8p7j2bww.streamlit.app/
 
 ---
 
