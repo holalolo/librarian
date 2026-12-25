@@ -1,0 +1,7 @@
+{
+  "embed_model": "all-MiniLM-L6-v2",
+  "dimensions": 384,
+  "n_chunks": 1389,
+  "chunk_size": 800,
+  "vocab_size": 4393
+}

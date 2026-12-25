@@ -1,0 +1,26 @@
+# Never commit secrets
+.env
+*.key
+secrets.*
+.streamlit/secrets.toml
+
+# The FastAPI docs are cloned separately, not part of this repo.
+# The README gives the two commands that fetch them.
+data/fastapi/
+
+# Python noise
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Reviewer bookkeeping, local to each person
+data/draft_questions_reviewed_*.json
+data/questions_*_skipped.json
+
+# Backups left behind by eval/remap_questions.py
+*.bak
+
+# User feedback from the deployed app. May contain questions typed by
+# real users, so it stays out of the repository.
+data/feedback.jsonl

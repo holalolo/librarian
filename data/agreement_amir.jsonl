@@ -1,0 +1,15 @@
+{"source_chunk_id": "c01234", "question": "What does setting table=True do when creating a model in SQLModel?", "verdict": "accept", "reviewer": "amir"}
+{"source_chunk_id": "c00307", "question": "What type of object does the lifespan parameter of the FastAPI app take?", "verdict": "accept", "reviewer": "amir"}
+{"source_chunk_id": "c00082", "question": "How does FastAPI handle utility functions that are created with a normal def compared to async def?", "verdict": "accept", "reviewer": "amir"}
+{"source_chunk_id": "c00566", "question": "What tools can be used to monitor CPU and RAM usage on a server?", "verdict": "accept", "reviewer": "amir"}
+{"source_chunk_id": "c00754", "question": "How many JSON Schemas can OpenAPI generate for the same Pydantic model when using Pydantic v2?", "verdict": "accept", "reviewer": "amir"}
+{"source_chunk_id": "c01235", "question": "Why is `int | None` used for the primary key field in SQLModel?", "verdict": "accept", "reviewer": "amir"}
+{"source_chunk_id": "c00308", "question": "How can startup and shutdown event handlers be declared in terms of function definitions?", "verdict": "accept", "reviewer": "amir"}
+{"source_chunk_id": "c00083", "question": "How do FastAPI applications rank in the independent TechEmpower benchmarks?", "verdict": "accept", "reviewer": "amir"}
+{"source_chunk_id": "c00567", "question": "What are the main concepts to keep in mind when deciding how to deploy a FastAPI application?", "verdict": "accept", "reviewer": "amir"}
+{"source_chunk_id": "c00758", "question": "How do clients know whether a JSON response field with a default value of null will always be present?", "verdict": "accept", "reviewer": "amir"}
+{"source_chunk_id": "c00770", "question": "Which exceptions can you raise in FastAPI to show errors to the client and abort a request?", "verdict": "accept", "reviewer": "amir"}
+{"source_chunk_id": "c01243", "question": "How do you run the FastAPI application from the console?", "verdict": "accept", "reviewer": "amir"}
+{"source_chunk_id": "c00481", "question": "Where does the WebSocket class in FastAPI come from?", "verdict": "accept", "reviewer": "amir"}
+{"source_chunk_id": "c00024", "question": "What are some similarities between FastAPI and Molten?", "verdict": "accept", "reviewer": "amir"}
+{"source_chunk_id": "c00570", "question": "How do Linux containers compare to full virtual machines in terms of resource consumption?", "verdict": "accept", "reviewer": "amir"}

@@ -1,0 +1,8 @@
+# Project 2: The Librarian - dependencies
+# Install with:  pip install -r requirements.txt
+
+sentence-transformers>=3.0.0   # local embeddings + cross-encoder reranker
+rank-bm25>=0.2.2               # keyword search
+numpy>=1.24.0                  # vector store and cosine similarity
+google-genai>=0.3.0            # answer generation and the eval judge
+streamlit>=1.30.0              # the deployed web app
